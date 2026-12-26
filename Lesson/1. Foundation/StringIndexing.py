@@ -12,8 +12,6 @@ print(credit_number[::2]) #print every second string in the whole string
 #Reverse the credit number
 print(credit_number[::-1]) #step = 1
 
-
-
 #Create a program to get the last 4 digits in the user credit number
 userCreditNum = input("Enter your credit number: ")
 
