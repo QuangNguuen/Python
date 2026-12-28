@@ -20,6 +20,8 @@ while time <= 0:
         print("Time cannot be equal or less than 0. Please try again")
 
 
-total = initial * (1 + rate/100)** time
+total = initial * (1 + rate/100)** time  #Compound once per year
+#rate/100 = Convert rate into decimal
+
 
 print(f"Balance after {time} year(s): ${total:.2f}")
